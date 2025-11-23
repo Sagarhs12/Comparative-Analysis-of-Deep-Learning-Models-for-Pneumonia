@@ -1,1 +1,2 @@
 # Comparative-Analysis-of-Deep-Learning-Models-for-Pneumonia
+Developed a deep-learning-based system for pneumonia detection from chest X-ray images using multiple CNN architectures. Built a full workflow including model training, Grad-CAM explainability, automated PDF reporting, audio-based explanation, email delivery, and performance visualization. Implemented evaluation metrics, analytics pipeline, and comparison dashboards to improve diagnostic accuracy.
